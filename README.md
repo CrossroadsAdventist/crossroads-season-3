@@ -6,8 +6,7 @@ deploy folder (`crossroads-season-2` repo) and are loaded by absolute URL,
 so no MP3s are duplicated. This is the no-Spotify route for Hanna's mom,
 who doesn't use Spotify.
 
-Season 3 starts with Episode 63, "My Adopted Sister Was Jealous of My
-Perfect Life!" (the Season 3 Special, Poppy, 2026-11-28, 50:27), and
+Season 3 starts with Episode 63, "The Sister I Almost Lost" (the Season 3 Special, Poppy, 2026-11-28, 50:27), and
 Episode 64, "The Field Trip" (Florence, 2026-11-28, 19:40). Season 2
 ended at Episode 62 (Hanna, 2026-11-28: all episodes after the Special
 are Season 3).
