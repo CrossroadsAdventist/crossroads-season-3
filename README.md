@@ -9,7 +9,10 @@ who doesn't use Spotify.
 Season 3 starts with Episode 63, "The Sister I Almost Lost" (the Season 3 Special, Poppy, 2026-11-28, 50:27), and
 Episode 64, "The Field Trip" (Florence, 2026-11-28, 19:40), and Episode 65,
 "The Welcome Party" (Florence, 2026-11-29, 12:03; v5 QC PASS 2026-11-30 — both v4
-crackle lines fixed, one marginal watch item "Oh, okay." @03:28). Season 2
+crackle lines fixed, one marginal watch item "Oh, okay." @03:28), and Episode 66,
+"The For Sale Sign" (Florence, 2026-11-30, 26:41; v3 QC PASS 2026-11-30 — both v2
+crackle lines fixed, "It makes sense that you're grieving that." @07:04 and
+"That's something." @22:52; v3 also drops v2's doubled sign-off). Season 2
 ended at Episode 62 (Hanna, 2026-11-28: all episodes after the Special
 are Season 3).
 
@@ -71,5 +74,5 @@ All-Episodes page.
   https://crossroadsadventist.github.io/crossroads-season-1/
 - Season 2 player (Episodes 22–62):
   https://crossroadsadventist.github.io/crossroads-season-2/
-- All Episodes player (Episodes 1–65):
+- All Episodes player (Episodes 1–66):
   https://crossroadsadventist.github.io/crossroads/
